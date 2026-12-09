@@ -1,16 +1,29 @@
-# React + Vite
+# Karthik Tamil's Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal website, built with React and Vite and hosted on GitHub Pages.
+It includes my academic and personal projects such as an Etymology Tree Generator.
 
-Currently, two official plugins are available:
+## Etymology Tree Generator
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Enter an English word to see its ancestry as a tree. A Python script preprocesses Wiktionary data into small JSON files, so no backend is needed.
 
-## React Compiler
+## Building the word JSONs
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The generated files are not committed for space reasons. They are built before running or
+deploying the site.
 
-## Expanding the ESLint configuration
+These are steps I took to generate these files:
+1. Download [raw-wiktextract-data.jsonl.gz](https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz)
+   (about 2.9 GB) into the project root.
+2. Run the script from the project root:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   ```bash
+   python scripts/build_ety.py
+   ```
+
+The output goes to `public/ety/`, grouped by the first two letters of each word.
+
+## Data credit
+
+Etymology data comes from [Wiktionary](https://en.wiktionary.org) via
+[Kaikki](https://kaikki.org), under CC BY-SA.

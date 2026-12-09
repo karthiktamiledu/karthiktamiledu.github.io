@@ -15,7 +15,7 @@ function Layout({ children }) {
           <nav className="d-flex gap-3">
             <NavLink to="/" enFd className={navClass}>Home</NavLink>
             <NavLink to="/projects" className={navClass}>Projects</NavLink>
-            <NavLink to="/etymology" className={navClass}>Etymology Chart Generator</NavLink>
+            <NavLink to="/etymology" className={navClass}>Etymology Tree Generator</NavLink>
             <NavLink to="/about" className={navClass}>About</NavLink>
           </nav>
         </div>
