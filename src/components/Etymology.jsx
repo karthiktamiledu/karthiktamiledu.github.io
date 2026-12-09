@@ -26,7 +26,6 @@ async function loadChains(word) {
     const words = await cache[key];
     if (!Object.hasOwn(words, word)) return [];
     const data = words[word];
-    // works whether you saved one chain per word or several
     return typeof data[0]?.[0] === 'object' ? data : [data];
 }
 

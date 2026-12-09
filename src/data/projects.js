@@ -1,7 +1,3 @@
-// Each project: { title, period, context, description, tech: [], links: [{label, url}], featured }
-// context = course/lab/advisor for academic, or just a short tagline for personal.
-// featured: true surfaces it on the Home page.
-
 export const academicProjects = [
   {
     title: 'Fairness Interventions in Automated Essay Scoring',
