@@ -2,6 +2,9 @@ import { NavLink } from 'react-router-dom';
 import logoDark from '../assets/darkLogo.jpg';
 import { profile } from '../data/site';
 
+const navClass = ({ isActive }) =>
+  `text-white text-decoration-none nav-link ${isActive ? 'active' : ''}`;
+
 function Layout({ children }) {
   return (
     <div className="d-flex flex-column min-vh-100">
@@ -10,23 +13,10 @@ function Layout({ children }) {
           <img src={logoDark} height="28" alt="logo" />
 
           <nav className="d-flex gap-3">
-            <NavLink to="/" end className={({ isActive }) =>
-                `text-white text-decoration-none nav-link ${
-                    isActive ? 'active' : ''
-                }`
-            }>Home</NavLink>
-
-            <NavLink to="/projects" className={({ isActive }) =>
-                `text-white text-decoration-none nav-link ${
-                  isActive ? 'active' : ''
-                }`
-            }>Projects</NavLink>
-
-            <NavLink to="/about" className={({ isActive }) =>
-                `text-white text-decoration-none nav-link ${
-                  isActive ? 'active' : ''
-                }`
-            }>About</NavLink>
+            <NavLink to="/" enFd className={navClass}>Home</NavLink>
+            <NavLink to="/projects" className={navClass}>Projects</NavLink>
+            <NavLink to="/etymology" className={navClass}>Etymology Chart Generator</NavLink>
+            <NavLink to="/about" className={navClass}>About</NavLink>
           </nav>
         </div>
       </header>

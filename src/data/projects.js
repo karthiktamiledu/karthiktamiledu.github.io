@@ -30,6 +30,18 @@ export const academicProjects = [
     featured: true,
   },
   {
+    title: 'Freq: Digital Radio App',
+    period: 'Nov 2025 - Dec 2025',
+    context: 'CSEN 268 - Mobile App Development',
+    description:
+      'Built a cross-platform Flutter radio app for streaming thousands of stations worldwide, with nearby search, saved favorites, and Firebase login. In a team of 3, handled UI polish and navigation following Material 3 (splash animation, animated route transitions, GPS search shortcut, app icons across 5 screens), and implemented favorites from the player page, synced across devices through Firebase.',
+    tech: ['Flutter', 'Dart', 'Firebase'],
+    links: [
+      { label: 'Repo', url: 'https://github.com/karthiktamiledu/Freq' },
+    ],
+    featured: false,
+  },
+  {
     title: 'Accessible Virtual Tours',
     period: 'Sep 2023 - Jul 2024',
     context: 'SCU HCI Lab',
@@ -43,4 +55,18 @@ export const academicProjects = [
   },
 ];
 
-export const personalProjects = [];
+export const personalProjects = [
+  {
+    title: 'Etymology Tree Explorer',
+    period: 'Dec 2026',
+    context: 'Trace where English words come from',
+    description:
+      'Built a React tool that displays a word\'s ancestry as a branching tree. A Python script preprocesses Wiktionary data from Kaikki into small static JSON files, so that retreival time is minimized.',
+    tech: ['React', 'Vite', 'Python', 'JavaScript'],
+    links: [
+      { label: 'Demo', url: '/#/etymology' },
+      { label: 'Repo', url: 'https://github.com/karthiktamiledu/karthiktamiledu.github.io' },
+    ],
+    featured: false,
+  },
+];

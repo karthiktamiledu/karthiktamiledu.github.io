@@ -1,0 +1,66 @@
+.tree {
+  overflow-x: auto;
+  text-align: center;
+}
+
+.tree ul {
+  display: flex;
+  justify-content: center;
+  width: max-content;
+  min-width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tree li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding: 20px 8px 0;
+}
+
+.ety-card {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 16px;
+  border: 1px solid #888;
+  border-radius: 8px;
+}
+
+.tree li>ul {
+  position: relative;
+  padding-top: 20px;
+}
+
+.tree li>ul::before,
+.tree li li::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 20px;
+  border-left: 1px solid #888;
+}
+
+.tree li li::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  border-top: 1px solid #888;
+}
+
+.tree li li:first-child::after {
+  left: 50%;
+}
+
+.tree li li:last-child::after {
+  right: 50%;
+}
+
+.tree li li:only-child::after {
+  display: none;
+}
