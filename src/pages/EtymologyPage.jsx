@@ -8,8 +8,7 @@ export default function EtymologyPage() {
                 <h1 className="mb-4">Etymology Tree Generator</h1>
                 <Etymology />
                 <p className="mb-4">
-                    Type an English word to see where it came from. The tree starts with your word and branches down through its earlier forms. Not every word is covered, and some
-                    histories may be incompletem these will be fixed in an update soon.
+                    Type an English word to see where it came from. The tree starts with your word and branches down through its earlier forms. More words and expanded etymologies coming soon.
                 </p>
                 <p className="small mt-4">
                     Data from <a href="https://en.wiktionary.org">Wiktionary</a> via{' '}
